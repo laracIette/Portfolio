@@ -31,6 +31,7 @@ function init() {
     data["structure"].forEach(proj => {
         addProject(projects.get(proj));
     });
+    navigateTab(Category.All);
 }
 function addPinned(project) {
     const pinnedDiv = document.querySelector('#pinned-div');
@@ -350,9 +351,6 @@ function updateAvailableTools() {
     });
 }
 function navigateTab(category) {
-    if (currentCategory === category) {
-        return;
-    }
     currentCategory = category;
     updateAvailableTools();
     updateActiveProjects();

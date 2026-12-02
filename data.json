@@ -1,30 +1,6 @@
 {
     "tools" : [
         {
-            "id": "unrealEngine",
-            "name": "Unreal Engine",
-            "pageUrl": "https://unrealengine.com",
-            "imageUrl": "tools/unrealEngine.png"
-        },
-        {
-            "id": "unity",
-            "name": "Unity",
-            "pageUrl": "https://unity.com",
-            "imageUrl": "tools/unity.png"
-        },
-        {
-            "id": "python",
-            "name": "Python",
-            "pageUrl": "https://python.org",
-            "imageUrl": "tools/python.png"
-        },
-        {
-            "id": "pygame",
-            "name": "Pygame",
-            "pageUrl": "https://pygame.org",
-            "imageUrl": "tools/pygame.png"
-        },
-        {
             "id": "cpp",
             "name": "C++",
             "pageUrl": "https://isocpp.org",
@@ -37,28 +13,28 @@
             "imageUrl": "tools/csharp.png"
         },
         {
-            "id": "sdl2",
-            "name": "SDL2",
-            "pageUrl": "https://libsdl.org",
-            "imageUrl": "tools/sdl2.png"
+            "id": "python",
+            "name": "Python",
+            "pageUrl": "https://python.org",
+            "imageUrl": "tools/python.png"
         },
         {
-            "id": "opentk",
-            "name": "OpenTK",
-            "pageUrl": "https://opentk.net",
-            "imageUrl": "tools/opentk.png"
+            "id": "rust",
+            "name": "Rust",
+            "pageUrl": "https://rust-lang.org",
+            "imageUrl": "tools/rust.png"
         },
         {
-            "id": "vulkan",
-            "name": "Vulkan",
-            "pageUrl": "https://vulkan.org",
-            "imageUrl": "tools/vulkan.png"
+            "id": "unrealEngine",
+            "name": "Unreal Engine",
+            "pageUrl": "https://unrealengine.com",
+            "imageUrl": "tools/unrealEngine.png"
         },
         {
-            "id": "flutter",
-            "name": "Flutter",
-            "pageUrl": "https://flutter.dev",
-            "imageUrl": "tools/flutter.png"
+            "id": "unity",
+            "name": "Unity",
+            "pageUrl": "https://unity.com",
+            "imageUrl": "tools/unity.png"
         },
         {
             "id": "react",
@@ -67,10 +43,40 @@
             "imageUrl": "tools/react.png"
         },
         {
+            "id": "vulkan",
+            "name": "Vulkan",
+            "pageUrl": "https://vulkan.org",
+            "imageUrl": "tools/vulkan.png"
+        },
+        {
+            "id": "pygame",
+            "name": "Pygame",
+            "pageUrl": "https://pygame.org",
+            "imageUrl": "tools/pygame.png"
+        },
+        {
             "id": "supabase",
             "name": "Supabase",
             "pageUrl": "https://supabase.com",
             "imageUrl": "tools/supabase.png"
+        },
+        {
+            "id": "flutter",
+            "name": "Flutter",
+            "pageUrl": "https://flutter.dev",
+            "imageUrl": "tools/flutter.png"
+        },
+        {
+            "id": "opentk",
+            "name": "OpenTK",
+            "pageUrl": "https://opentk.net",
+            "imageUrl": "tools/opentk.png"
+        },
+        {
+            "id": "sdl2",
+            "name": "SDL2",
+            "pageUrl": "https://libsdl.org",
+            "imageUrl": "tools/sdl2.png"
         }
     ],
     "links": [
@@ -474,6 +480,23 @@
                     "url": "https://github.com/laracIette/RoomMessenger"
                 }
             ]
+        },
+        {
+            "id": "words",
+            "name": "Words",
+            "category": "Other",
+            "imageUrl": "projects/images/words.png",
+            "gifUrl": "projects/gifs/words.gif",
+            "description": "An application about connecting words together.",
+            "pageText": "This is one of my first Rust projects. Made in about 3 days, I chose to work on this project with a Rust only GUI library to better understand how a Rust application should be designed.\n\nI chose the iced library so I could make the UI in Rust without needing a separate frontend language, and to learn an Elm-like state and update architecture.",
+            "date": "Dec 2026",
+            "tools": ["rust"],
+            "links": [
+                {
+                    "id": "github",
+                    "url": "https://github.com/laracIette/Words"
+                }
+            ]
         }
     ],
     "pinned": [
@@ -481,6 +504,7 @@
         "kotonoEngine"
     ],
     "structure" : [
+        "words",
         "kotonoEngine",
         "roomMessenger",
         "souveniste",

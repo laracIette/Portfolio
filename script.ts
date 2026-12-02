@@ -68,6 +68,8 @@ function init(): void {
     data["structure"].forEach(proj => {
         addProject(projects.get(proj)!);
     });
+
+    navigateTab(Category.All);
 }
 
 function addPinned(project: Project): void {
@@ -438,13 +440,9 @@ function updateAvailableTools(): void {
 }
 
 function navigateTab(category: Category): void {
-    if (currentCategory === category) {
-        return;
-    }
     currentCategory = category;
 
     updateAvailableTools();
-
     updateActiveProjects();
 
     document.querySelector<HTMLDivElement>(`#tabs-div`)?.querySelectorAll<HTMLDivElement>('.tab')
